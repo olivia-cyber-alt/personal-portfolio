@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Olivia| Personal Portfolio</title>
+
+    <style>
+        /* GENERAL STYLING */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f0ff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #512b81;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e0c3fc;
+        }
+
+        /* HOME SECTION */
+
+        #home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 50px 8%;
+            gap: 30px;
+        }
+
+        .home-text h2 {
+            font-size: 42px;
+            color: #512b81;
+        }
+
+        .home-text h3 {
+            font-size: 25px;
+            margin: 10px 0;
+        }
+
+        .home-text p {
+            margin-bottom: 25px;
+        }
+
+        .home-image img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid #512b81;
+        }
+
+        /* BUTTONS */
+
+        .btn {
+            display: inline-block;
+            background-color: #512b81;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn:hover {
+            background-color: #7445a5;
+        }
+
+        /* GENERAL SECTIONS */
+
+        section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #512b81;
+            margin-bottom: 30px;
+        }
+
+        /* ABOUT */
+
+        #about p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        /* EDUCATION */
+
+        .education-box {
+            background: white;
+            padding: 25px;
+            margin: 15px auto;
+            max-width: 600px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        /* SKILLS */
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            background: white;
+            padding: 25px;
+            width: 180px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ddd;
+            font-weight: bold;
+        }
+
+        /* PROJECTS */
+
+        .projects-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .project {
+            background: white;
+            padding: 25px;
+            width: 280px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        /* CONTACT */
+
+        form {
+            max-width: 500px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 15px;
+            font-family: Arial;
+        }
+
+        textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #512b81;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            #home {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .home-text h2 {
+                font-size: 32px;
+            }
+
+            .home-image img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>Olivia.</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section id="home">
+
+        <div class="home-text">
+
+            <h2>Hello, I'm Olivia!</h2>
+
+            <h3>A Student & Future Developer</h3>
+
+            <p>
+                Welcome to my personal portfolio.
+                I am passionate about technology,
+                creativity and learning new things.
+            </p>
+
+            <a href="#about" class="btn">Discover More</a>
+
+        </div>
+
+
+        <div class="home-image">
+
+            <img
+                src="https://placehold.co/400x400/512b81/ffffff?text=My+Photo"
+                alt="My Profile Picture">
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            My name is Olivia. I am a student with
+            an interest in engineering
+            and web development.
+
+            I enjoy learning about technology,
+            solving problems and developing
+            new skills.
+
+            My goal is to become a skilled
+            technology professional.
+        </p>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+
+    <section id="education">
+
+        <h2 class="section-title">My Education</h2>
+
+        <div class="education-box">
+
+            <h3>University Education</h3>
+
+            <p>Biomedical Engineering Student</p>
+
+            <p>Learning programming and health technology.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML</div>
+
+            <div class="skill">CSS</div>
+
+            <div class="skill">JavaScript</div>
+
+            <div class="skill">Computer Skills</div>
+
+            <div class="skill">Communication</div>
+
+            <div class="skill">Problem Solving</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project">     
+                
+                <h3>My First Website</h3>
+
+                <p>
+                    A simple website created using HTML.
+                </p>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    My personal portfolio built with
+                    HTML, CSS and JavaScript.
+                </p>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>Future Projects</h3>
+
+                <p>
+                    More fascinating projects coming soon!
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Have a question? Send me a message.</p>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"t
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required>
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Olivia's Portfolio.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Welcome button
+
+        document.querySelector(".btn").addEventListener("click", function() {
+            console.log("Welcome to my portfolio!");
+        });
+
+
+        // Contact form
+
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+
+            alert("Thank you, " + name + "! Your message has been received.");
+
+            document.getElementById("contactForm").reset();
+
+        });
+
+    </script>
+
+</body>
+
+</html>
